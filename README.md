@@ -17,7 +17,7 @@ A fully interactive, console-based Rock-Paper-Scissors game built using C++. The
 ## 🚀 How to Run
 1. Clone the repository:
    `bash
-   git clone [https://github.com/YOUR_USERNAME/Rock-Paper-Scissors.git](https://github.com/YOUR_USERNAME/Rock-Paper-Scissors.git)
+   git clone [https://github.com/YOUR_USERNAME/Rock-Paper-Scissors.git](https://github.com/Tawfeeq-zabad/Rock-Paper-Scissors.git)
 
 
 ## 🤝 Connect with Me
